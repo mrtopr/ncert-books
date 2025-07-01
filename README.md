@@ -1,7 +1,7 @@
 📚 NCERT Books – कक्षा 7 से 12 (हिंदी माध्यम)
 यह वेबसाइट NCERT की कक्षा 7 से 12 तक की हिंदी माध्यम की पुस्तकों को सुव्यवस्थित और आसानी से एक्सेस करने योग्य बनाती है।
 
-🔗 लाइव वेबसाइट: https://mrtopr.github.io/ncert-books/
+🔗 Website Link: https://mrtopr.github.io/ncert-books/
 
 ✨ विशेषताएँ
 ✅ कक्षा 7 से 12 तक की हिंदी माध्यम की NCERT किताबें
